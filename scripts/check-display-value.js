@@ -1,4 +1,8 @@
 #!/usr/bin/env node
+// LEGACY - kept for reference only (Nov 2026 code review). Not part of any current
+// workflow; CLAUDE.md "Leftover scripts" says what each was for. Don't run it
+// without Adam's OK. Paid Google calls and deals.json writes still go through the
+// guard (dry run by default, typed approval, hard call cap, backup before writing).
 // Read-only check. Confirms getDisplayValue() returns null for exactly the
 // deals flagged "likely" truncated in reports/truncated-deals-report.md,
 // and a non-null value for everything else.

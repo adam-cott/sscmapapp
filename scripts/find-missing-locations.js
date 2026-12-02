@@ -1,4 +1,8 @@
 #!/usr/bin/env node
+// LEGACY - kept for reference only (Nov 2026 code review). Not part of any current
+// workflow; CLAUDE.md "Leftover scripts" says what each was for. Don't run it
+// without Adam's OK. Paid Google calls and deals.json writes still go through the
+// guard (dry run by default, typed approval, hard call cap, backup before writing).
 // Usage:
 //   node scripts/find-missing-locations.js                (dry run: lists the queries, makes no requests)
 //   GOOGLE_MAPS_API_KEY=your_key node scripts/find-missing-locations.js --live

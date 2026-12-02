@@ -1,3 +1,5 @@
+// LEGACY - not imported anywhere (Nov 2026 review). Kept as a reference for the
+// accent-bar pattern CLAUDE.md mentions; safe to delete.
 import { useEffect, useRef, useState } from 'react'
 
 export default function UndoToast({ message, onUndo, onDismiss, duration = 4000 }) {
